@@ -1,0 +1,11 @@
+-- File: VoidzowareUI.lua --[[ VoidzowareUI Library Owner: Voidzoware Version: 1.0.0 ]]
+
+local VERSION = "1.0.0"
+
+-- EMPTY library table (your own Voidzoware library, no Rayfield) local UI = {}
+
+-- Optional: placeholder notification function function UI:Notify(data) print("[VoidzowareUI Notification]", data.Title, data.Content) end
+
+-- Expose version UI.VoidzowareVersion = VERSION
+
+-- Return the library table return UI
